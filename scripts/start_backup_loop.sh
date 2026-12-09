@@ -3,7 +3,7 @@ FOLDER="${GITHUB_WORKSPACE:-$(pwd)}"
 BACKUP_DEST="backblaze:codespace-windows-backup"
 
 echo "📦 Backup Loop Started..."
-echo "📍 Destination: Backblaze Bucket: codespace-windows-backup"
+echo "📍 Destination: Backblaze Bucket: ambrosiatique"
 
 while true; do
     echo "🕒 Running Backup at $(date)..."
