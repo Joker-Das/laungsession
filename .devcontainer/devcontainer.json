@@ -1,0 +1,22 @@
+{
+  "name": "Windows VPS (Free Tier)",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {},
+    "ghcr.io/devcontainers/features/common-utils:2": {}
+  },
+  "forwardPorts": [
+    5900, 
+    8080,
+    22
+  ],
+  "postCreateCommand": "chmod +x ${containerWorkspaceFolder}/scripts/*.sh",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-vscode.remote-explorer",
+        "humao.crontab-editor"
+      ]
+    }
+  }
+}
