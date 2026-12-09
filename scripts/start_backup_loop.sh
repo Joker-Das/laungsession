@@ -1,6 +1,6 @@
 #!/bin/bash
 FOLDER="${GITHUB_WORKSPACE:-$(pwd)}"
-BACKUP_DEST="backblaze:codespace-windows-backup"
+BACKUP_DEST="backblaze:ambrosiatique"
 
 echo "📦 Backup Loop Started..."
 echo "📍 Destination: Backblaze Bucket: ambrosiatique"
