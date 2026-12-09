@@ -9,8 +9,8 @@ cat > $DIR/rclone.conf <<EOF
 [backblaze]
 type = s3
 provider = Other
-access_key_id = YOUR_APPLICATION_KEY_ID_HERE       # <<< REPLACE WITH YOUR KEY ID
-secret_access_key = YOUR_APPLICATION_KEY_HERE      # <<< REPLACE WITH YOUR FULL KEY
+access_key_id = 003e7e9c8e37c1d0000000001       # <<< REPLACE WITH YOUR KEY ID
+secret_access_key = K003Dz0AmZ3Dt6EwHttReJEkr6LL2sI      # <<< REPLACE WITH YOUR FULL KEY
 endpoint = s3.us-west-004.backblazeb2.com
 location = us-west-004
 acl = private
