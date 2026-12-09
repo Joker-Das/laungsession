@@ -11,8 +11,8 @@ type = s3
 provider = Other
 access_key_id = 003e7e9c8e37c1d0000000001       # <<< REPLACE WITH YOUR KEY ID
 secret_access_key = K003Dz0AmZ3Dt6EwHttReJEkr6LL2sI      # <<< REPLACE WITH YOUR FULL KEY
-endpoint = s3.us-west-004.backblazeb2.com
-location = us-west-004
+endpoint = s3.eu-central-003.backblazeb2.com
+location = eu-central-003
 acl = private
 EOF
 
