@@ -1,0 +1,7 @@
+*.log
+*.conf
+node_modules
+.env
+.vscode
+data/
+tmp/
